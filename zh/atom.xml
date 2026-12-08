@@ -1,22 +1,22 @@
 <?xml version="1.0" encoding="utf-8"?>
 <?xml-stylesheet href="/feeds/atom-style.xsl" type="text/xsl"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
-    <id>https://wangchangwei.github.io/zh/</id>
+    <id>https://changwei.wang/zh/</id>
     <title>changwei</title>
     <updated>2026-12-08T00:00:00.000Z</updated>
     <generator>Astro-Theme-Retypeset with Feed for Node.js</generator>
     <author>
         <name>changwei</name>
-        <uri>https://wangchangwei.github.io/</uri>
+        <uri>https://changwei.wang/</uri>
     </author>
-    <link rel="alternate" href="https://wangchangwei.github.io/zh/"/>
-    <link rel="self" href="https://wangchangwei.github.io/zh/atom.xml"/>
+    <link rel="alternate" href="https://changwei.wang/zh/"/>
+    <link rel="self" href="https://changwei.wang/zh/atom.xml"/>
     <subtitle>记录读到、做过和想明白的事。</subtitle>
     <rights>Copyright © 2026 changwei</rights>
     <entry>
         <title type="html"><![CDATA[从一页纸开始]]></title>
-        <id>https://wangchangwei.github.io/zh/posts/hello-blog/</id>
-        <link href="https://wangchangwei.github.io/zh/posts/hello-blog/"/>
+        <id>https://changwei.wang/zh/posts/hello-blog/</id>
+        <link href="https://changwei.wang/zh/posts/hello-blog/"/>
         <updated>2026-12-08T00:00:00.000Z</updated>
         <summary type="html"><![CDATA[新博客的第一篇演示文章，试试标题、引用和正文的排版。]]></summary>
         <content type="html"><![CDATA[<p>这是新博客的第一篇演示文章。写下几段文字，看看它们在首页、文章页和 RSS 里读起来怎么样。</p>
@@ -29,14 +29,14 @@
 ]]></content>
         <author>
             <name>changwei</name>
-            <uri>https://wangchangwei.github.io/</uri>
+            <uri>https://changwei.wang/</uri>
         </author>
         <published>2026-12-08T00:00:00.000Z</published>
     </entry>
     <entry>
         <title type="html"><![CDATA[在 Google Cloud 上使用 Claude 模型构建智能体]]></title>
-        <id>https://wangchangwei.github.io/zh/posts/build-agents-with-claude-platform-on-google-cloud/</id>
-        <link href="https://wangchangwei.github.io/zh/posts/build-agents-with-claude-platform-on-google-cloud/"/>
+        <id>https://changwei.wang/zh/posts/build-agents-with-claude-platform-on-google-cloud/</id>
+        <link href="https://changwei.wang/zh/posts/build-agents-with-claude-platform-on-google-cloud/"/>
         <updated>2026-11-17T18:00:00.000Z</updated>
         <summary type="html"><![CDATA[完整的 Claude Platform 现已登陆 Google Cloud——用你现有的 Google Cloud 账户即可构建智能体。]]></summary>
         <content type="html"><![CDATA[<p>完整的 Claude Platform 现已登陆 Google Cloud。借助 Google Cloud 上的 Claude 模型（Anthropic 托管），你可以构建能够处理文件、运行代码、使用 Skills（技能）并处理长时程任务的智能体，而这一切都可以在你现有的 Google Cloud 账户中完成。平台由 Anthropic 运营。你的团队使用现有的 Google Cloud IAM 凭证，用量会从你的 Google Cloud 承诺额度中扣减，并统一计入一张 Google Cloud 账单。</p>
@@ -48,14 +48,14 @@
 ]]></content>
         <author>
             <name>changwei</name>
-            <uri>https://wangchangwei.github.io/</uri>
+            <uri>https://changwei.wang/</uri>
         </author>
         <published>2026-11-17T18:00:00.000Z</published>
     </entry>
     <entry>
         <title type="html"><![CDATA[构建常驻智能体]]></title>
-        <id>https://wangchangwei.github.io/zh/posts/building-always-on-agents/</id>
-        <link href="https://wangchangwei.github.io/zh/posts/building-always-on-agents/"/>
+        <id>https://changwei.wang/zh/posts/building-always-on-agents/</id>
+        <link href="https://changwei.wang/zh/posts/building-always-on-agents/"/>
         <updated>2026-11-13T00:00:00.000Z</updated>
         <summary type="html"><![CDATA[常驻智能体会无限期运行，在多个会话之间决定如何行动、何时行动。本指南将逐一介绍它们的核心原语，以及这些原语如何协同工作。]]></summary>
         <content type="html"><![CDATA[<p>过去几个月里，我们看到常驻智能体（always-on agent）重新兴起。</p>
@@ -158,14 +158,14 @@
 ]]></content>
         <author>
             <name>changwei</name>
-            <uri>https://wangchangwei.github.io/</uri>
+            <uri>https://changwei.wang/</uri>
         </author>
         <published>2026-11-13T00:00:00.000Z</published>
     </entry>
     <entry>
         <title type="html"><![CDATA[面向初创企业的 Claude Tag 指南]]></title>
-        <id>https://wangchangwei.github.io/zh/posts/claude-tag-guide-for-startups/</id>
-        <link href="https://wangchangwei.github.io/zh/posts/claude-tag-guide-for-startups/"/>
+        <id>https://changwei.wang/zh/posts/claude-tag-guide-for-startups/</id>
+        <link href="https://changwei.wang/zh/posts/claude-tag-guide-for-startups/"/>
         <updated>2026-11-13T00:00:00.000Z</updated>
         <summary type="html"><![CDATA[领先的初创企业如何借助 Claude Tag 更快交付并扩展运营]]></summary>
         <content type="html"><![CDATA[<p>初创企业往往节奏飞快，团队精简，每个人身兼数职。在许多方面，<a href="https://claude.com/product/tag">Claude Tag</a>（beta）都很契合初创企业的工作方式。你在承载上下文的 Slack 频道里 @Claude，添加连接器，让团队一起分配任务并引导任务推进。</p>
@@ -522,14 +522,14 @@
 ]]></content>
         <author>
             <name>changwei</name>
-            <uri>https://wangchangwei.github.io/</uri>
+            <uri>https://changwei.wang/</uri>
         </author>
         <published>2026-11-13T00:00:00.000Z</published>
     </entry>
     <entry>
         <title type="html"><![CDATA[Claude for Nonprofits：让 Claude 在第一天就发挥作用的员工指南]]></title>
-        <id>https://wangchangwei.github.io/zh/posts/claude-for-nonprofits-a-staff-guide-to-making-claude-useful-on-day-one/</id>
-        <link href="https://wangchangwei.github.io/zh/posts/claude-for-nonprofits-a-staff-guide-to-making-claude-useful-on-day-one/"/>
+        <id>https://changwei.wang/zh/posts/claude-for-nonprofits-a-staff-guide-to-making-claude-useful-on-day-one/</id>
+        <link href="https://changwei.wang/zh/posts/claude-for-nonprofits-a-staff-guide-to-making-claude-useful-on-day-one/"/>
         <updated>2026-11-12T18:00:00.000Z</updated>
         <summary type="html"><![CDATA[大多数非营利组织员工使用 Claude 的方式都是：打开对话，粘贴一些内容，得到一个还算不错但很笼统的回答，然后回去继续手工干活。]]></summary>
         <content type="html"><![CDATA[<p>大多数非营利组织员工使用 Claude 的方式都一样：打开对话，粘贴一些内容，得到一个还算不错但很笼统的回答，然后回去继续手工干活。这不是你的问题。真正重要的工作存在于你的文件、你的捐赠者记录和同事的头脑中，而 Claude 目前还看不到这些。</p>
@@ -542,14 +542,14 @@
 ]]></content>
         <author>
             <name>changwei</name>
-            <uri>https://wangchangwei.github.io/</uri>
+            <uri>https://changwei.wang/</uri>
         </author>
         <published>2026-11-12T18:00:00.000Z</published>
     </entry>
     <entry>
         <title type="html"><![CDATA[Curative 如何借助 Claude 上的智能体构建全国医疗服务提供方网络]]></title>
-        <id>https://wangchangwei.github.io/zh/posts/how-curative-is-building-a-national-provider-network-with-agents-on-claude/</id>
-        <link href="https://wangchangwei.github.io/zh/posts/how-curative-is-building-a-national-provider-network-with-agents-on-claude/"/>
+        <id>https://changwei.wang/zh/posts/how-curative-is-building-a-national-provider-network-with-agents-on-claude/</id>
+        <link href="https://changwei.wang/zh/posts/how-curative-is-building-a-national-provider-network-with-agents-on-claude/"/>
         <updated>2026-11-10T00:00:00.000Z</updated>
         <summary type="html"><![CDATA[Curative 的交易智能体每周谈判 2,000 多份医疗服务提供方合同。]]></summary>
         <content type="html"><![CDATA[<p><em>在<strong>初创公司如何用 Claude 构建产品</strong>系列中，我们重点介绍初创公司如何借助 AI 变革所在行业。本文分享 Curative 如何在 Claude 上构建一套分层智能体体系，使医疗服务提供方合同的签署速度比其团队在 2025 年时快约 50 倍。</em></p>
@@ -645,14 +645,14 @@
 ]]></content>
         <author>
             <name>changwei</name>
-            <uri>https://wangchangwei.github.io/</uri>
+            <uri>https://changwei.wang/</uri>
         </author>
         <published>2026-11-10T00:00:00.000Z</published>
     </entry>
     <entry>
         <title type="html"><![CDATA[使用 Claude Fable 5.2 安全扩展多智能体团队]]></title>
-        <id>https://wangchangwei.github.io/zh/posts/safely-scaling-multi-agent-teams-with-fable-5-2/</id>
-        <link href="https://wangchangwei.github.io/zh/posts/safely-scaling-multi-agent-teams-with-fable-5-2/"/>
+        <id>https://changwei.wang/zh/posts/safely-scaling-multi-agent-teams-with-fable-5-2/</id>
+        <link href="https://changwei.wang/zh/posts/safely-scaling-multi-agent-teams-with-fable-5-2/"/>
         <updated>2026-11-09T00:00:00.000Z</updated>
         <summary type="html"><![CDATA[一支由 1,000 个智能体组成的团队运行 Claude Fable 5.2 的早期版本，借助通用工具、共享数据库和分层安全控制，复现了费马大定理的形式化证明。]]></summary>
         <content type="html"><![CDATA[<p>多智能体团队能够解决具有挑战性的长时程问题。<a href="https://www.anthropic.com/research/formalizing-fermats-last-theorem">今年九月</a>，我们发表了费马大定理的首个端到端形式化证明，它由数十个运行内部研究模型的智能体编写，该模型大致相当于 Claude Fable 5.1。那项工作依赖 Prove2Me（一个用于数学形式化的平台）以及一位研究者的指导。在一项新的小型实验中，一支由 1,000 个智能体组成的团队运行 Claude Fable 5.2 的早期版本，在没有 Prove2Me 提供的脚手架、也没有研究者引导的情况下复现了该证明。该团队耗时 28.7 小时，使用的输出 token 只有原来的三分之一，写出的证明长度仅为原版的七分之一。</p>
@@ -776,14 +776,14 @@
 ]]></content>
         <author>
             <name>changwei</name>
-            <uri>https://wangchangwei.github.io/</uri>
+            <uri>https://changwei.wang/</uri>
         </author>
         <published>2026-11-09T00:00:00.000Z</published>
     </entry>
     <entry>
         <title type="html"><![CDATA[该用哪个 Claude 模型来构建？]]></title>
-        <id>https://wangchangwei.github.io/zh/posts/which-claude-model-should-you-build-with/</id>
-        <link href="https://wangchangwei.github.io/zh/posts/which-claude-model-should-you-build-with/"/>
+        <id>https://changwei.wang/zh/posts/which-claude-model-should-you-build-with/</id>
+        <link href="https://changwei.wang/zh/posts/which-claude-model-should-you-build-with/"/>
         <updated>2026-11-09T00:00:00.000Z</updated>
         <summary type="html"><![CDATA[如何根据任务、成本和 effort 级别，在 Claude Fable 5.2、Opus 5.5、Sonnet 5.5 和 Haiku 5.5 之间做出选择。]]></summary>
         <content type="html"><![CDATA[<p>当前 Claude 产品线有四款正式可用的模型：Claude Haiku 5.5、Claude Sonnet 5.5、Claude Opus 5.5 和 Claude Fable 5.2。Claude Mythos 5.2 是我们在网络安全与生命科学研究领域能力最强的模型，可通过我们的验证计划获取。</p>
@@ -1052,14 +1052,14 @@ model: haiku
 ]]></content>
         <author>
             <name>changwei</name>
-            <uri>https://wangchangwei.github.io/</uri>
+            <uri>https://changwei.wang/</uri>
         </author>
         <published>2026-11-09T00:00:00.000Z</published>
     </entry>
     <entry>
         <title type="html"><![CDATA[统一版 Claude：对管理员意味着什么]]></title>
-        <id>https://wangchangwei.github.io/zh/posts/unified-claude-what-it-means-for-admins/</id>
-        <link href="https://wangchangwei.github.io/zh/posts/unified-claude-what-it-means-for-admins/"/>
+        <id>https://changwei.wang/zh/posts/unified-claude-what-it-means-for-admins/</id>
+        <link href="https://changwei.wang/zh/posts/unified-claude-what-it-means-for-admins/"/>
         <updated>2026-11-04T21:00:00.000Z</updated>
         <summary type="html"><![CDATA[Chat 与 Cowork 正在合并为跨 web、桌面端和移动端的单一、更简洁的 Claude 体验。]]></summary>
         <content type="html"><![CDATA[<p>Chat 与 Cowork 正在合并为跨 web、桌面端和移动端的单一、更简洁的 Claude 体验：从提出一个简单问题到产出包含完整分析的交付物，一切都在同一个地方完成。</p>
@@ -1071,14 +1071,14 @@ model: haiku
 ]]></content>
         <author>
             <name>changwei</name>
-            <uri>https://wangchangwei.github.io/</uri>
+            <uri>https://changwei.wang/</uri>
         </author>
         <published>2026-11-04T21:00:00.000Z</published>
     </entry>
     <entry>
         <title type="html"><![CDATA[在 Google Cloud 上管理 Claude Code 的成本并展示投资回报]]></title>
-        <id>https://wangchangwei.github.io/zh/posts/how-to-manage-costs-and-demonstrate-roi-for-claude-code-on-google-cloud/</id>
-        <link href="https://wangchangwei.github.io/zh/posts/how-to-manage-costs-and-demonstrate-roi-for-claude-code-on-google-cloud/"/>
+        <id>https://changwei.wang/zh/posts/how-to-manage-costs-and-demonstrate-roi-for-claude-code-on-google-cloud/</id>
+        <link href="https://changwei.wang/zh/posts/how-to-manage-costs-and-demonstrate-roi-for-claude-code-on-google-cloud/"/>
         <updated>2026-10-27T00:00:00.000Z</updated>
         <summary type="html"><![CDATA[在 Google Cloud 上管理 Claude Code 成本并衡量投资回报的最佳实践。]]></summary>
         <content type="html"><![CDATA[<p>随着组织将越来越多的工作交给 Claude Code，支出也随之增长，平台团队需要一种既能控制成本、又能了解影响的方式。受近期与 Google Cloud 联合举办的<a href="https://www.anthropic.com/webinars/how-to-control-costs-and-show-roi-for-claude-code-on-google-cloud">一场网络研讨会（在新标签页中打开）</a>启发，我们分享使用 Claude Code 的组织如何在 Google Cloud 上更好地跟踪和优化这些考量，包括三个核心杠杆：控制（control）、跟踪（track）和证明（prove）。</p>
@@ -1182,14 +1182,14 @@ model: haiku
 ]]></content>
         <author>
             <name>changwei</name>
-            <uri>https://wangchangwei.github.io/</uri>
+            <uri>https://changwei.wang/</uri>
         </author>
         <published>2026-10-27T00:00:00.000Z</published>
     </entry>
     <entry>
         <title type="html"><![CDATA[构建智能体：何时将子智能体折叠进主智能体循环]]></title>
-        <id>https://wangchangwei.github.io/zh/posts/building-agents-when-to-fold-subagents-into-your-main-agent-loop/</id>
-        <link href="https://wangchangwei.github.io/zh/posts/building-agents-when-to-fold-subagents-into-your-main-agent-loop/"/>
+        <id>https://changwei.wang/zh/posts/building-agents-when-to-fold-subagents-into-your-main-agent-loop/</id>
+        <link href="https://changwei.wang/zh/posts/building-agents-when-to-fold-subagents-into-your-main-agent-loop/"/>
         <updated>2026-10-22T00:00:00.000Z</updated>
         <summary type="html"><![CDATA[在 Claude Platform 中构建智能体时，减少子智能体的使用、转而采用渐进式披露的上下文与工具，可以在提升质量的同时降低成本和延迟。以下是何时以及如何迁移。]]></summary>
         <content type="html"><![CDATA[<p><em>如果你在 Claude Platform 中构建了一个包含多个子智能体的智能体，可以看看哪些子智能体适合用我们的<a href="https://github.com/anthropics/single-agent-loop-kit">迁移工具包</a>折叠进主智能体循环。它会运行一套引导式工作流，帮你识别现有模式、评估替代方案并验证最佳方案。其中包含一个演示，你可以先在模拟系统上试用，再应用到你的智能体上。</em></p>
@@ -1304,14 +1304,14 @@ model: haiku
 ]]></content>
         <author>
             <name>changwei</name>
-            <uri>https://wangchangwei.github.io/</uri>
+            <uri>https://changwei.wang/</uri>
         </author>
         <published>2026-10-22T00:00:00.000Z</published>
     </entry>
     <entry>
         <title type="html"><![CDATA[在 Anthropic 重新设计源代码管理]]></title>
-        <id>https://wangchangwei.github.io/zh/posts/redesigning-source-control/</id>
-        <link href="https://wangchangwei.github.io/zh/posts/redesigning-source-control/"/>
+        <id>https://changwei.wang/zh/posts/redesigning-source-control/</id>
+        <link href="https://changwei.wang/zh/posts/redesigning-source-control/"/>
         <updated>2026-10-19T00:00:00.000Z</updated>
         <summary type="html"><![CDATA[随着合并到 Anthropic 单体仓库的代码量从每天约 2,500 次增长到超过 30,000 次，源代码管理成了最大的开发瓶颈。以下是团队如何构建 Scion——一个为常在线智能体设计的自研版本控制系统——并在五个月内从 git 迁移的过程。]]></summary>
         <content type="html"><![CDATA[<p><em>10 月 15 日更新，补充了关于那些率先采用我们在 Scion 中使用的许多技术的项目的更多细节。</em></p>
@@ -1369,14 +1369,14 @@ model: haiku
 ]]></content>
         <author>
             <name>changwei</name>
-            <uri>https://wangchangwei.github.io/</uri>
+            <uri>https://changwei.wang/</uri>
         </author>
         <published>2026-10-19T00:00:00.000Z</published>
     </entry>
     <entry>
         <title type="html"><![CDATA[Anthropic 日本的一位 BDR 如何用 Claude Managed Agents 度过一天]]></title>
-        <id>https://wangchangwei.github.io/zh/posts/how-an-anthropic-japan-business-development-representative-runs-his-day/</id>
-        <link href="https://wangchangwei.github.io/zh/posts/how-an-anthropic-japan-business-development-representative-runs-his-day/"/>
+        <id>https://changwei.wang/zh/posts/how-an-anthropic-japan-business-development-representative-runs-his-day/</id>
+        <link href="https://changwei.wang/zh/posts/how-an-anthropic-japan-business-development-representative-runs-his-day/"/>
         <updated>2026-10-16T00:00:00.000Z</updated>
         <summary type="html"><![CDATA[一位业务拓展代表如何用 Claude Managed Agents 和 Claude Tag 清理他的入站队列，并起草双语客户邮件。]]></summary>
         <content type="html"><![CDATA[<p>作为 Anthropic 日本团队的一名业务拓展代表（BDR），我的工作是向日本企业展示 Claude 如何简化和自动化他们的工作流，但直到今年早些时候，我的大部分工作仍然是手工完成的。我每天早上要花几个小时分配和筛选线索，然后用日语或英语写邮件。在剩下的时间里，我更新 CRM，通常落后一天甚至更久。现在，我的智能体在我一天开始之前就把大部分工作准备好了，我只需要审阅。</p>
@@ -1444,14 +1444,14 @@ model: haiku
 ]]></content>
         <author>
             <name>changwei</name>
-            <uri>https://wangchangwei.github.io/</uri>
+            <uri>https://changwei.wang/</uri>
         </author>
         <published>2026-10-16T00:00:00.000Z</published>
     </entry>
     <entry>
         <title type="html"><![CDATA[Claude Code 团队如何进行代码审查]]></title>
-        <id>https://wangchangwei.github.io/zh/posts/solving-code-review-at-anthropic/</id>
-        <link href="https://wangchangwei.github.io/zh/posts/solving-code-review-at-anthropic/"/>
+        <id>https://changwei.wang/zh/posts/solving-code-review-at-anthropic/</id>
+        <link href="https://changwei.wang/zh/posts/solving-code-review-at-anthropic/"/>
         <updated>2026-10-16T00:00:00.000Z</updated>
         <summary type="html"><![CDATA[当智能体以如此规模产出代码时，你该如何进行代码审查？Claude Code 团队分享了他们的审查流程，从 Claude 验证自身工作到按风险分级的人工审批，并附上一份可供采纳的检查清单。]]></summary>
         <content type="html"><![CDATA[<p>我们之前说过，Claude Code 自身约 90% 的代码由 Claude 编写。那么，面对这样的产出规模，我们如何审查代码？现在还有人读代码吗？如果出了问题，谁来发现？</p>
@@ -1629,14 +1629,14 @@ model: haiku
 ]]></content>
         <author>
             <name>changwei</name>
-            <uri>https://wangchangwei.github.io/</uri>
+            <uri>https://changwei.wang/</uri>
         </author>
         <published>2026-10-16T00:00:00.000Z</published>
     </entry>
     <entry>
         <title type="html"><![CDATA[构建高效的智能体自动化]]></title>
-        <id>https://wangchangwei.github.io/zh/posts/building-effective-agent-automations/</id>
-        <link href="https://wangchangwei.github.io/zh/posts/building-effective-agent-automations/"/>
+        <id>https://changwei.wang/zh/posts/building-effective-agent-automations/</id>
+        <link href="https://changwei.wang/zh/posts/building-effective-agent-automations/"/>
         <updated>2026-10-08T00:00:00.000Z</updated>
         <summary type="html"><![CDATA[一篇关于定时 Claude Managed Agents 自动化的参考实现演练，包含配置文件以及避免常见失败模式的六条规则。]]></summary>
         <content type="html"><![CDATA[<p>随着 AI 加速我们的工作，跟上节奏变得越来越难。在 Anthropic，<a href="https://claude.com/resources/articles/how-an-anthropic-japan-business-development-representative-runs-his-day">简单的智能体自动化</a>经常被用来帮忙。它们通常<a href="https://claude.com/resources/articles/whats-new-in-claude-managed-agents">按计划运行</a>，在后台收集上下文，并主动告诉我们所需的信息。但构建高效的智能体自动化并不容易：它们可能在无人察觉的情况下失去对某个来源的访问权限，或者无法遵循我们的偏好。</p>
@@ -1849,14 +1849,14 @@ The reader's time zone is America/New_York. Work out every date in that zone.
 ]]></content>
         <author>
             <name>changwei</name>
-            <uri>https://wangchangwei.github.io/</uri>
+            <uri>https://changwei.wang/</uri>
         </author>
         <published>2026-10-08T00:00:00.000Z</published>
     </entry>
     <entry>
         <title type="html"><![CDATA[用 Claude 自动化评估设计与爬山优化]]></title>
-        <id>https://wangchangwei.github.io/zh/posts/automating-eval-design-and-hillclimbing/</id>
-        <link href="https://wangchangwei.github.io/zh/posts/automating-eval-design-and-hillclimbing/"/>
+        <id>https://changwei.wang/zh/posts/automating-eval-design-and-hillclimbing/</id>
+        <link href="https://changwei.wang/zh/posts/automating-eval-design-and-hillclimbing/"/>
         <updated>2026-10-07T00:00:00.000Z</updated>
         <summary type="html"><![CDATA[关于如何设计评估并针对评估进行爬山优化而不自欺欺人的原则，以及 claude-api skill 的 build-eval 和 hillclimb 命令如何将这些原则付诸实践。\n\n\n]]></summary>
         <content type="html"><![CDATA[<p>评估（eval）能提供信号，说明你的应用或 skill 在特定任务上表现如何。但设计评估，并在评估上提升表现而不自欺欺人，是件难事。我们已在 <a href="https://github.com/anthropics/skills/tree/main/skills/claude-api">claude-api skill</a> 中为这两件事都加入了指导。</p>
@@ -1987,14 +1987,14 @@ The reader's time zone is America/New_York. Work out every date in that zone.
 ]]></content>
         <author>
             <name>changwei</name>
-            <uri>https://wangchangwei.github.io/</uri>
+            <uri>https://changwei.wang/</uri>
         </author>
         <published>2026-10-07T00:00:00.000Z</published>
     </entry>
     <entry>
         <title type="html"><![CDATA[AI 投资公司]]></title>
-        <id>https://wangchangwei.github.io/zh/posts/the-ai-investment-firm/</id>
-        <link href="https://wangchangwei.github.io/zh/posts/the-ai-investment-firm/"/>
+        <id>https://changwei.wang/zh/posts/the-ai-investment-firm/</id>
+        <link href="https://changwei.wang/zh/posts/the-ai-investment-firm/"/>
         <updated>2026-10-07T00:00:00.000Z</updated>
         <summary type="html"><![CDATA[我们基于与投资机构的合作经验，概述 AI 应用的最佳实践，以及 Claude 为各团队承担的工作。]]></summary>
         <content type="html"><![CDATA[<p>本指南面向投资与交易机构：对冲基金、系统化管理人、做市商、数字资产公司、私募股权与私募信贷机构、风险投资机构、财富管理机构以及财务顾问。在 AI 应用曲线上走得最远的机构，已经从在流程边缘试点 AI，转向重建其运营模式：工作如何划分、由谁完成、如何管控。</p>
@@ -2007,14 +2007,14 @@ The reader's time zone is America/New_York. Work out every date in that zone.
 ]]></content>
         <author>
             <name>changwei</name>
-            <uri>https://wangchangwei.github.io/</uri>
+            <uri>https://changwei.wang/</uri>
         </author>
         <published>2026-10-07T00:00:00.000Z</published>
     </entry>
     <entry>
         <title type="html"><![CDATA[云端 Claude Code：云会话实战指南]]></title>
-        <id>https://wangchangwei.github.io/zh/posts/claude-code-in-the-cloud/</id>
-        <link href="https://wangchangwei.github.io/zh/posts/claude-code-in-the-cloud/"/>
+        <id>https://changwei.wang/zh/posts/claude-code-in-the-cloud/</id>
+        <link href="https://changwei.wang/zh/posts/claude-code-in-the-cloud/"/>
         <updated>2026-10-06T00:00:00.000Z</updated>
         <summary type="html"><![CDATA[当 Claude Code 在自己的机器上运行时，会发生哪些变化，哪些工作流因此受益，以及如何一次就成功连接 GitHub。\n\n\n]]></summary>
         <content type="html"><![CDATA[<p>你大概是在自己笔记本电脑的终端里运行 <a href="https://claude.com/product/claude-code">Claude Code</a>。那个会话在三个方面依赖这台笔记本：</p>
@@ -2298,14 +2298,14 @@ claude --teleport &lt;session-id&gt;
 ]]></content>
         <author>
             <name>changwei</name>
-            <uri>https://wangchangwei.github.io/</uri>
+            <uri>https://changwei.wang/</uri>
         </author>
         <published>2026-10-06T00:00:00.000Z</published>
     </entry>
     <entry>
         <title type="html"><![CDATA[Cresta 如何将 CX 专业知识转化为基于 Claude Agent SDK 的智能体构建器]]></title>
-        <id>https://wangchangwei.github.io/zh/posts/how-cresta-turned-cx-expertise-into-an-agent-builder-on-the-claude-agent-sdk/</id>
-        <link href="https://wangchangwei.github.io/zh/posts/how-cresta-turned-cx-expertise-into-an-agent-builder-on-the-claude-agent-sdk/"/>
+        <id>https://changwei.wang/zh/posts/how-cresta-turned-cx-expertise-into-an-agent-builder-on-the-claude-agent-sdk/</id>
+        <link href="https://changwei.wang/zh/posts/how-cresta-turned-cx-expertise-into-an-agent-builder-on-the-claude-agent-sdk/"/>
         <updated>2026-10-05T00:00:00.000Z</updated>
         <summary type="html"><![CDATA[了解 Cresta 如何在 Claude Agent SDK 上构建 Conductor——一个能构建其他智能体的智能体，以及团队如何在每个新的 Claude 模型发布时对其进行评估。]]></summary>
         <content type="html"><![CDATA[<p><em>在我们的系列文章 <strong>How startups build with Claude</strong> 中，我们关注 AI 产品背后的决策。本文中，我们探讨 <a href="https://cresta.com/">Cresta</a> 如何将其构建 AI 原生客户体验的专业能力带入 <a href="https://cresta.com/blog/cresta-conductor-the-agent-for-ai-agent-development">Conductor</a>——一个帮助开发者构建和改进其他智能体的智能体。</em></p>
@@ -2426,14 +2426,14 @@ claude --teleport &lt;session-id&gt;
 ]]></content>
         <author>
             <name>changwei</name>
-            <uri>https://wangchangwei.github.io/</uri>
+            <uri>https://changwei.wang/</uri>
         </author>
         <published>2026-10-05T00:00:00.000Z</published>
     </entry>
     <entry>
         <title type="html"><![CDATA[Claude Code mods 入门]]></title>
-        <id>https://wangchangwei.github.io/zh/posts/getting-started-with-claude-code-mods/</id>
-        <link href="https://wangchangwei.github.io/zh/posts/getting-started-with-claude-code-mods/"/>
+        <id>https://changwei.wang/zh/posts/getting-started-with-claude-code-mods/</id>
+        <link href="https://changwei.wang/zh/posts/getting-started-with-claude-code-mods/"/>
         <updated>2026-10-01T00:00:00.000Z</updated>
         <summary type="html"><![CDATA[mod 是一个小型 JavaScript 或 TypeScript 文件，运行在你的 Claude Code 会话中。它可以观察正在发生的事...]]></summary>
         <content type="html"><![CDATA[<p>mod 是一个小型 JavaScript 或 TypeScript 文件，运行在你的 <a href="https://claude.com/product/claude-code">Claude Code</a> 会话中。它可以观察正在发生的事、改变 Claude Code 的行为，或者在终端或桌面应用中绘制自己的 UI。你不需要先学 API 就能试一个。运行 <code>claude</code>，然后描述你想要的 mod。当它询问时允许热重载，这一轮结束时 mod 就会出现。</p>
@@ -2883,14 +2883,14 @@ on("command.run", { command: "replay" }, async ($, e) =&gt; ({ text: (await open
 ]]></content>
         <author>
             <name>changwei</name>
-            <uri>https://wangchangwei.github.io/</uri>
+            <uri>https://changwei.wang/</uri>
         </author>
         <published>2026-10-01T00:00:00.000Z</published>
     </entry>
     <entry>
         <title type="html"><![CDATA[Anthropic 的销售团队如何用 Claude Managed Agents 重建入站流程]]></title>
-        <id>https://wangchangwei.github.io/zh/posts/how-anthropics-sales-team-rebuilt-inbound-with-claude-managed-agents/</id>
-        <link href="https://wangchangwei.github.io/zh/posts/how-anthropics-sales-team-rebuilt-inbound-with-claude-managed-agents/"/>
+        <id>https://changwei.wang/zh/posts/how-anthropics-sales-team-rebuilt-inbound-with-claude-managed-agents/</id>
+        <link href="https://changwei.wang/zh/posts/how-anthropics-sales-team-rebuilt-inbound-with-claude-managed-agents/"/>
         <updated>2026-09-30T00:00:00.000Z</updated>
         <summary type="html"><![CDATA[Anthropic 的销售开发负责人 Carl Johnson 分享了由 Claude 驱动的购买智能体如今如何回答大多数入站客户的问题，以及这如何改变了我们销售团队的工作方式。]]></summary>
         <content type="html"><![CDATA[<p>作为一名销售负责人，我很不情愿地承认：不久前，那些想为公司购买 Claude 的人并不能足够快地得到他们需要的答案。他们填写了我们的 Contact Sales 表单，却要等太久才能收到回复，有时要等好几天。他们的大多数问题都很简单：某个方案多少钱、是否有席位最低要求，或者我们能否满足 HIPAA 的合同要求。答案就在我们的文档和支持文章里，但客户希望有人能快速带他们走一遍。</p>
@@ -2939,14 +2939,14 @@ on("command.run", { command: "replay" }, async ($, e) =&gt; ({ text: (await open
 ]]></content>
         <author>
             <name>changwei</name>
-            <uri>https://wangchangwei.github.io/</uri>
+            <uri>https://changwei.wang/</uri>
         </author>
         <published>2026-09-30T00:00:00.000Z</published>
     </entry>
     <entry>
         <title type="html"><![CDATA[你可以指导的智能体：Asana 如何用 Claude 构建人机团队]]></title>
-        <id>https://wangchangwei.github.io/zh/posts/agents-you-can-coach-how-asana-builds-human-agent-teams-with-claude/</id>
-        <link href="https://wangchangwei.github.io/zh/posts/agents-you-can-coach-how-asana-builds-human-agent-teams-with-claude/"/>
+        <id>https://changwei.wang/zh/posts/agents-you-can-coach-how-asana-builds-human-agent-teams-with-claude/</id>
+        <link href="https://changwei.wang/zh/posts/agents-you-can-coach-how-asana-builds-human-agent-teams-with-claude/"/>
         <updated>2026-09-29T00:00:00.000Z</updated>
         <summary type="html"><![CDATA[Asana 首席产品官 Arnab Bose 讲述 Asana 如何将 AI 智能体作为团队成员来运作：划定角色范围、共享记忆，并让所有人都能看到它们的工作。\n\n‍]]></summary>
         <content type="html"><![CDATA[<p><em>这是本系列关于构建人机团队（human-agent teams）的第三篇文章。<a href="https://claude.com/resources/articles/building-effective-human-agent-teams">第一篇</a>分享了我们在 Anthropic 实践多人协作式 AI 的经验。<a href="https://claude.com/resources/articles/turning-conversation-into-knowledge-how-slack-builds-human-agent-teams">第二篇</a>分享了 Slack 如何将职场对话转化为智能体所需的上下文。本篇则探讨当智能体在团队日常工作的同一平台上运行时，会发生哪些变化。</em></p>
@@ -3015,14 +3015,14 @@ on("command.run", { command: "replay" }, async ($, e) =&gt; ({ text: (await open
 ]]></content>
         <author>
             <name>changwei</name>
-            <uri>https://wangchangwei.github.io/</uri>
+            <uri>https://changwei.wang/</uri>
         </author>
         <published>2026-09-29T00:00:00.000Z</published>
     </entry>
     <entry>
         <title type="html"><![CDATA[使用 Claude Sonnet 5.5 构建]]></title>
-        <id>https://wangchangwei.github.io/zh/posts/building-with-claude-sonnet-5-5/</id>
-        <link href="https://wangchangwei.github.io/zh/posts/building-with-claude-sonnet-5-5/"/>
+        <id>https://changwei.wang/zh/posts/building-with-claude-sonnet-5-5/</id>
+        <link href="https://changwei.wang/zh/posts/building-with-claude-sonnet-5-5/"/>
         <updated>2026-09-28T00:00:00.000Z</updated>
         <summary type="html"><![CDATA[何时选择 Sonnet 而非 Opus、它的成本是多少，以及如何调优它。]]></summary>
         <content type="html"><![CDATA[<p>Claude Sonnet 5.5 是继 <a href="https://claude.dev/blog/getting-the-most-out-of-opus-5-5/">Opus 5.5</a> 之后，Claude 5.5 家族中的第二个模型。它相比 Sonnet 5 是一次明显的升级，更聪明、更高效，速度也提升了 30%。每 token 的价格保持不变，而且由于 Sonnet 5.5 完成同样的工作通常需要的 token 少得多，对大多数工作而言成本最多可降低 30%。</p>
@@ -3308,14 +3308,14 @@ did not run and why instead of reporting the change as done.
 ]]></content>
         <author>
             <name>changwei</name>
-            <uri>https://wangchangwei.github.io/</uri>
+            <uri>https://changwei.wang/</uri>
         </author>
         <published>2026-09-28T00:00:00.000Z</published>
     </entry>
     <entry>
         <title type="html"><![CDATA[使用 Claude Code：花好你的 effort]]></title>
-        <id>https://wangchangwei.github.io/zh/posts/spending-your-effort/</id>
-        <link href="https://wangchangwei.github.io/zh/posts/spending-your-effort/"/>
+        <id>https://changwei.wang/zh/posts/spending-your-effort/</id>
+        <link href="https://changwei.wang/zh/posts/spending-your-effort/"/>
         <updated>2026-09-25T00:00:00.000Z</updated>
         <summary type="html"><![CDATA[effort 究竟是什么，以及在 Claude Code 中何时该用哪一档——来自我对三个构建版本的亲身测试，以及对 Opus 5.5 和 Fable 5.1 上 Terminal-Bench 3.0 的深入分析。]]></summary>
         <content type="html"><![CDATA[<p>我们最新的 Claude 模型最出色的地方之一，是它们能响应 effort，而不会在 Claude Code 中<a href="https://claude.dev/blog/lessons-from-building-claude-code-prompt-caching-is-everything/">破坏提示词缓存</a>，但我从用户那里收到了很多关于这方面的问题。<a href="https://claude.com/blog/claude-model-and-effort-level-in-claude-code">effort 究竟是什么</a>，什么时候该用哪一档 effort？我们为什么需要 effort？</p>
@@ -3414,14 +3414,14 @@ did not run and why instead of reporting the change as done.
 ]]></content>
         <author>
             <name>changwei</name>
-            <uri>https://wangchangwei.github.io/</uri>
+            <uri>https://changwei.wang/</uri>
         </author>
         <published>2026-09-25T00:00:00.000Z</published>
     </entry>
     <entry>
         <title type="html"><![CDATA[Opus 5.5 上完成一项任务的成本]]></title>
-        <id>https://wangchangwei.github.io/zh/posts/what-a-task-costs-on-opus-5-5/</id>
-        <link href="https://wangchangwei.github.io/zh/posts/what-a-task-costs-on-opus-5-5/"/>
+        <id>https://changwei.wang/zh/posts/what-a-task-costs-on-opus-5-5/</id>
+        <link href="https://changwei.wang/zh/posts/what-a-task-costs-on-opus-5-5/"/>
         <updated>2026-09-25T00:00:00.000Z</updated>
         <summary type="html"><![CDATA[相同的 token 价格，落到每项任务上可能花费截然不同的金额。了解在 Opus 5.5 上 Claude Code 任务的花费，以及哪些设置会改变账单。]]></summary>
         <content type="html"><![CDATA[<h2>任务的成本，以及重试的成本</h2>
@@ -3652,7 +3652,7 @@ did not run and why instead of reporting the change as done.
 ]]></content>
         <author>
             <name>changwei</name>
-            <uri>https://wangchangwei.github.io/</uri>
+            <uri>https://changwei.wang/</uri>
         </author>
         <published>2026-09-25T00:00:00.000Z</published>
     </entry>

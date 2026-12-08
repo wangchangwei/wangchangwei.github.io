@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /~partytown/
 
-Sitemap: https://wangchangwei.github.io/sitemap-index.xml
+Sitemap: https://changwei.wang/sitemap-index.xml

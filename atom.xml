@@ -1,22 +1,22 @@
 <?xml version="1.0" encoding="utf-8"?>
 <?xml-stylesheet href="/feeds/atom-style.xsl" type="text/xsl"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
-    <id>https://wangchangwei.github.io/</id>
+    <id>https://changwei.wang/</id>
     <title>changwei</title>
     <updated>2026-12-08T00:00:00.000Z</updated>
     <generator>Astro-Theme-Retypeset with Feed for Node.js</generator>
     <author>
         <name>changwei</name>
-        <uri>https://wangchangwei.github.io/</uri>
+        <uri>https://changwei.wang/</uri>
     </author>
-    <link rel="alternate" href="https://wangchangwei.github.io/"/>
-    <link rel="self" href="https://wangchangwei.github.io/atom.xml"/>
+    <link rel="alternate" href="https://changwei.wang/"/>
+    <link rel="self" href="https://changwei.wang/atom.xml"/>
     <subtitle>记录读到、做过和想明白的事。</subtitle>
     <rights>Copyright © 2026 changwei</rights>
     <entry>
         <title type="html"><![CDATA[Welcome]]></title>
-        <id>https://wangchangwei.github.io/posts/welcome/</id>
-        <link href="https://wangchangwei.github.io/posts/welcome/"/>
+        <id>https://changwei.wang/posts/welcome/</id>
+        <link href="https://changwei.wang/posts/welcome/"/>
         <updated>2026-12-08T00:00:00.000Z</updated>
         <summary type="html"><![CDATA[A short note on what this site is and what goes in it.]]></summary>
         <content type="html"><![CDATA[<p>I write code, and I write about it. This site is where the second part happens.</p>
@@ -30,7 +30,7 @@
 ]]></content>
         <author>
             <name>changwei</name>
-            <uri>https://wangchangwei.github.io/</uri>
+            <uri>https://changwei.wang/</uri>
         </author>
         <published>2026-12-08T00:00:00.000Z</published>
     </entry>

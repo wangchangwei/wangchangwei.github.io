@@ -3,18 +3,18 @@
 <rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom">
     <channel>
         <title>changwei</title>
-        <link>https://wangchangwei.github.io/</link>
+        <link>https://changwei.wang/</link>
         <description>记录读到、做过和想明白的事。</description>
         <lastBuildDate>Tue, 08 Dec 2026 00:00:00 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>Astro-Theme-Retypeset with Feed for Node.js</generator>
         <language>en</language>
         <copyright>Copyright © 2026 changwei</copyright>
-        <atom:link href="https://wangchangwei.github.io/rss.xml" rel="self" type="application/rss+xml"/>
+        <atom:link href="https://changwei.wang/rss.xml" rel="self" type="application/rss+xml"/>
         <item>
             <title><![CDATA[Welcome]]></title>
-            <link>https://wangchangwei.github.io/posts/welcome/</link>
-            <guid isPermaLink="false">https://wangchangwei.github.io/posts/welcome/</guid>
+            <link>https://changwei.wang/posts/welcome/</link>
+            <guid isPermaLink="false">https://changwei.wang/posts/welcome/</guid>
             <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
             <description><![CDATA[A short note on what this site is and what goes in it.]]></description>
             <content:encoded><![CDATA[<p>I write code, and I write about it. This site is where the second part happens.</p>
