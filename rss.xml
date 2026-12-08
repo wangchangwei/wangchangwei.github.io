@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<?xml-stylesheet href="/feeds/rss-style.xsl" type="text/xsl"?>
+<rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom">
+    <channel>
+        <title>changwei</title>
+        <link>https://wangchangwei.github.io/</link>
+        <description>记录读到、做过和想明白的事。</description>
+        <lastBuildDate>Tue, 08 Dec 2026 00:00:00 GMT</lastBuildDate>
+        <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
+        <generator>Astro-Theme-Retypeset with Feed for Node.js</generator>
+        <language>zh</language>
+        <copyright>Copyright © 2026 changwei</copyright>
+        <atom:link href="https://wangchangwei.github.io/rss.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[从一页纸开始]]></title>
+            <link>https://wangchangwei.github.io/posts/hello-blog/</link>
+            <guid isPermaLink="false">https://wangchangwei.github.io/posts/hello-blog/</guid>
+            <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[新博客的第一篇演示文章，试试标题、引用和正文的排版。]]></description>
+            <content:encoded><![CDATA[<p>这是新博客的第一篇演示文章。写下几段文字，看看它们在首页、文章页和 RSS 里读起来怎么样。</p>
+<h2>先把想法写下来</h2>
+<p>读到一段有意思的文字，可以先记下它，再用自己的话说一遍。等过几天回来看，当时觉得理所当然的地方，往往正是值得多写几句的地方。</p>
+<blockquote>
+<p>写下来，是为了给以后的自己留一个可以接着想的地方。</p>
+</blockquote>
+<p>这篇文章用 Markdown 写成。后续文章会和它一起出现在<a href="/archives/">归档</a>，也可以用 <a href="/rss.xml">RSS</a> 订阅。</p>
+]]></content:encoded>
+            <author>changwei</author>
+        </item>
+    </channel>
+</rss>
